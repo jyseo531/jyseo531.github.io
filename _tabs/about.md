@@ -60,7 +60,11 @@ Since July 2024, I have been working as an Undergrad research intern, involved i
 > [paper](https://arxiv.org/pdf/2512.20136) |
 > [project-page](https://kuai-lab.github.io/cvpr2026m3kgrag/)
 
-> #### Coming Soon!
+> #### InterPhysGS: Contact-Aware Differentiable MPM for Learning Multi-Material Interactions with 3D Gaussian Splatting <span style="color:grey"> </span>
+> ##### **Submitted**
+> Nov 2026 <br>
+> 1st author *(**J Seo**, J Lee, J Hwang, S Kim, G Lin, S Kim)*  <br>
+> [paper-coming_soon]() 
 
 
 
