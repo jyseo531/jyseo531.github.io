@@ -64,7 +64,7 @@ Since July 2024, I have been working as an Undergrad research intern, involved i
 > ##### **Submitted**
 > Nov 2026 <br>
 > 1st author *(**J Seo**, J Lee, J Hwang, S Kim, G Lin, S Kim)*  <br>
-> [paper-coming_soon]() 
+> paper coming soon
 
 
 
